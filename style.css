@@ -50,3 +50,111 @@ article {
   border-radius: 8px;
   padding: 1rem;
 }
+nav a {
+  margin: 0 0.5rem;
+}
+
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  font: inherit;
+}
+
+button {
+  background: #0b3d6e;
+  color: white;
+  border: 0;
+  border-radius: 6px;
+  padding: 0.7rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+header {
+  padding: 2rem 1rem;
+  background: linear-gradient(135deg, #0b3d6e, #1565a8);
+}
+
+header h1 {
+  margin: 0 0 0.5rem;
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.3rem 1rem;
+  border: 1px solid white;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+nav a:hover, nav a:focus {
+  background: white;
+  color: #0b3d6e;
+}
+
+input, textarea {
+  border: 1px solid #7b8794;
+  border-radius: 6px;
+}
+
+form {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+article {
+  border-top: 4px solid #f2b705;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+article h3 {
+  margin-top: 0;
+  color: #0b3d6e;
+}
+article {
+  overflow: hidden;
+  padding: 0 0 0.5rem;
+  border: 0;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.2);
+}
+
+article img {
+  display: block;
+  border-radius: 0;
+}
+
+article h3, article p {
+  margin: 0.6rem 1rem;
+}
+
+article p:nth-of-type(1) {
+  background: #e8f1fb;
+  color: #0b3d6e;
+  font-weight: bold;
+  padding: 0.4rem 0.7rem;
+  border-radius: 8px;
+}
+main {
+  max-width: 1000px;
+}
+
+#hostel-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1rem;
+}
+
+#hostel-list img {
+  display: block;
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
