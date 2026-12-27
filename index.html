@@ -17,6 +17,13 @@
     <h2>Find a hostel near campus</h2>
     <p>Compare price, distance and facilities.</p>
     <p><strong>Note:</strong> These hostels are sample data, not real listings.</p>
+    <label for="search">Search by name</label>
+<input type="text" id="search">
+
+<label for="max-price">Maximum price (GH₵)</label>
+<input type="number" id="max-price" min="0">
+
+<p id="result-count" aria-live="polite"></p>
     <div id="hostel-list"></div>
   </main>
   <footer>
