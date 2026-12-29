@@ -1,11 +1,4 @@
-const hostels = [
-  { name: "Blue Palm Hostel", image: "images/hostel1.jpg", price: 3500, walk: 5, facilities: ["Water", "Wi-Fi"] },
-  { name: "Golden Gate Lodge", image: "images/hostel2.jpg", price: 4200, walk: 10, facilities: ["Water", "Security"] },
-  { name: "Unity Court", image: "images/hostel3.jpg", price: 2800, walk: 20, facilities: ["Water"] },
-  { name: "Scholars' Haven", image: "images/hostel4.jpg", price: 5000, walk: 3, facilities: ["Water", "Wi-Fi", "Security"] },
-  { name: "Sunrise Residence", image: "images/hostel5.jpg", price: 3000, walk: 15, facilities: ["Wi-Fi"] },
-  { name: "Cedar View Hostel", image: "images/hostel6.jpg", price: 4500, walk: 8, facilities: ["Water", "Security"] }
-];
+let hostels = [];
 
 const list = document.getElementById("hostel-list");
 const search = document.getElementById("search");
@@ -46,6 +39,19 @@ function showHostels() {
   });
 }
 
+async function loadHostels() {
+  count.textContent = "Loading hostels...";
+  const { data, error } = await db.from("hostels").select("*").order("id");
+
+  if (error) {
+    count.textContent = "Could not load hostels. Please try again later.";
+    return;
+  }
+
+  hostels = data;
+  showHostels();
+}
+
 search.addEventListener("input", showHostels);
 maxPrice.addEventListener("input", showHostels);
-showHostels();
+loadHostels();
