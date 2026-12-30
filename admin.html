@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - GCTU Hostel Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>GCTU Hostel Finder</h1>
+    <nav><a href="index.html">Home</a></nav>
+  </header>
+  <main>
+    <p id="status" aria-live="polite"></p>
+
+    <form id="login-form">
+      <h2>Admin login</h2>
+      <label for="email">Email</label>
+      <input type="email" id="email" required>
+      <label for="password">Password</label>
+      <input type="password" id="password" required>
+      <p><button type="submit">Log in</button></p>
+    </form>
+
+    <section id="admin-area" hidden>
+      <button type="button" id="logout">Log out</button>
+      <form id="hostel-form">
+        <h2>Add or edit a hostel</h2>
+        <label for="name">Name</label>
+        <input type="text" id="name" required maxlength="60">
+        <label for="price">Price per year (GH₵)</label>
+        <input type="number" id="price" required min="1">
+        <label for="walk">Walk (minutes)</label>
+        <input type="number" id="walk" required min="1">
+        <label for="facilities">Facilities (separate with commas)</label>
+        <input type="text" id="facilities" maxlength="100">
+       <label for="photo">Photo (JPG, PNG or WebP, up to 2 MB)</label>
+<input type="file" id="photo" accept="image/jpeg,image/png,image/webp">
+        <p><button type="submit">Save hostel</button>
+        <button type="reset">Clear</button></p>
+      </form>
+      <ul id="admin-list"></ul>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
